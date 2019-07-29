@@ -7,7 +7,9 @@ java version "1.8.0_201"`
 Java(TM) SE Runtime Environment (build 1.8.0_201-b09)
 Java HotSpot(TM) 64-Bit Server VM (build 25.201-b09, mixed mode)
 ```
-2.  We will use gradle as dependency management tool. 
+2. In your favorite IDE you have to install Lombook plugin that generates getters & setters for pojo entities.
+
+3.  We will use gradle as dependency management tool. 
 
 * Download the latest Gradle distribution: https://gradle.org/releases
 
@@ -31,7 +33,7 @@ JVM:          1.8.0_201 (Oracle Corporation 25.201-b09)
 OS:           Windows 10 10.0 amd64
 ```
 
-3. Sure you should have git client installed. 
+4. Sure you should have git client installed. 
 * TortoiseGit is a good choice if you're on Windows. https://tortoisegit.org/download/
 * Verify installation:
 ```
@@ -39,7 +41,7 @@ git --version
 git version 2.21.0.windows.1
 ```
 
-4. At some point we will need Apache Kafka installed to issue and distribute events in our project
+5. At some point we will need Apache Kafka installed to issue and distribute events in our project
 * For Kafka you also need Apache Zookeper: download and instract in some folder: http://zookeeper.apache.org/releases.html#download
 * Please be sure to download "bin" file version like: apache-zookeeper-xxx-bin.tar.gz (not apache-zookeeper-xxx.tar.gz)
 * Zookeper doesn't have configuration file by example, you should locate and rename zoo_sample.cfg to zoo.cfg* 
@@ -56,7 +58,7 @@ C:\programs\projects>call "c:\programs\java\jdk180_201"\bin\java "-Dzookeeper.lo
 ...
 ```
 * As you see, server is listening at port 2181
-5. Now you can download Apache Kafka from: https://www-eu.apache.org/dist/kafka/
+6. Now you can download Apache Kafka from: https://www-eu.apache.org/dist/kafka/
 * Extract to some local folder
 * Now you should go to Kafka config folder and edit “server.properties”
 * Find log.dirs and repelace after “=/tmp/kafka-logs” to “=C:\\kafka-logs” (or any other folder which will contain kafka internal state)
